@@ -1,0 +1,14 @@
+/* index.css */
+:root {
+  --color-gold: #D4A017;
+  --color-chocolate: #5C3A21;
+  --color-creme: #FFF8E7;
+  --color-gold-brown: #A9772F;
+  --color-caramel: #C68642;
+  --color-oat: #EFE1C6;
+  --color-cinnamon: #8B4A2B;
+  --color-espresso: #3B2417;
+
+  background-color: var(--color-creme);
+  color: var(--color-espresso);
+}
