@@ -1,0 +1,156 @@
+.checkout-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 28px 90px;
+}
+
+.checkout-page h1 {
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+.checkout-section {
+  border-top: 1px solid var(--color-divider);
+  padding-top: 24px;
+  margin-top: 24px;
+}
+
+.checkout-section:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.checkout-section h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.checkout-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-review-line {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.checkout-review-image {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  border-radius: var(--radius-sm);
+}
+
+.checkout-review-info {
+  flex: 1;
+}
+
+.checkout-review-info h4 {
+  margin: 0 0 2px;
+  font-size: 14px;
+}
+
+.checkout-review-info p {
+  margin: 0;
+  font-size: 12px;
+  color: color-mix(in srgb, var(--color-text) 65%, transparent);
+}
+
+.checkout-review-qty {
+  margin-top: 2px !important;
+}
+
+.checkout-review-total {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-gold);
+  white-space: nowrap;
+}
+
+.checkout-subtotal {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-divider);
+  margin-top: 16px;
+  padding-top: 14px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.checkout-address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.checkout-address-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  cursor: pointer;
+}
+
+.checkout-address-option.active {
+  border-color: var(--color-gold);
+  background: color-mix(in srgb, var(--color-gold) 10%, transparent);
+}
+
+.checkout-address-option h4 {
+  margin: 0 0 2px;
+  font-size: 14px;
+}
+
+.checkout-address-option p {
+  margin: 0;
+  font-size: 12px;
+  color: color-mix(in srgb, var(--color-text) 65%, transparent);
+}
+
+.checkout-empty-note {
+  font-size: 13px;
+  color: color-mix(in srgb, var(--color-text) 65%, transparent);
+  margin: 0 0 14px;
+}
+
+.checkout-address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.checkout-address-form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.checkout-address-form-row .account-field {
+  flex: 1;
+}
+
+.checkout-payment-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.checkout-error {
+  color: #b3382c;
+  font-size: 13px;
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.checkout-place-order {
+  width: 100%;
+  margin-top: 24px;
+}

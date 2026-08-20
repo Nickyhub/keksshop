@@ -1,36 +1,61 @@
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
+import Header from './components/Header'
+import NavBar from './components/NavBar'
+import Footer from './components/Footer'
 import Home from './pages/Home'
+import WhyUs from './pages/WhyUs'
 import Products from './pages/Products'
-import Process from './pages/Process'
-import Contact from './pages/Contact'
+import Customize from './pages/Customize'
+import Basket from './pages/Basket'
+import Checkout from './pages/Checkout'
+import Account from './pages/Account'
 import Feedback from './pages/Feedback'
-import Profile from './pages/ProfilePage'
-import CustomCookie from './pages/CustomCookie'
+import Contact from './pages/Contact'
+import AdminLogin from './pages/AdminLogin'
+import AdminDashboard from './pages/AdminDashboard'
+import RequireAuth from './components/RequireAuth'
+import RequireAdmin from './components/RequireAdmin'
 
 function App() {
   return (
     <BrowserRouter>
-      <nav>
-        <Link to="/">Home</Link>
-        <Link to="/products">Produkte</Link>
-        <Link to="/about">Unser Prozess</Link>
-        <Link to="/profile">Profil</Link>
-        <Link to="/feedback">Feedback</Link>
-        <Link to="/contact">Kontakt</Link>
-        <Link to="/customcookie">Dein Keks</Link>
+      <div className="site-chrome">
+        <Header />
+        <NavBar />
+      </div>
 
-      </nav>
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/why-us" element={<WhyUs />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/customize" element={<Customize />} />
+          <Route path="/basket" element={<Basket />} />
+          <Route
+            path="/checkout"
+            element={
+              <RequireAuth>
+                <Checkout />
+              </RequireAuth>
+            }
+          />
+          <Route path="/account" element={<Account />} />
+          <Route path="/feedback" element={<Feedback />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/admin" element={<AdminLogin />} />
+          <Route
+            path="/admin/dashboard"
+            element={
+              <RequireAdmin>
+                <AdminDashboard />
+              </RequireAdmin>
+            }
+          />
+        </Routes>
+      </main>
 
-      <Routes>
-        <Route path="/" element={<Home/>} />
-        <Route path="/products" element={<Products/>} />
-        <Route path="/about" element={<Process/>} />
-        <Route path="/profile" element={<Profile/>} />
-        <Route path="/feedback" element={<Feedback/>} />
-        <Route path="/contact" element={<Contact/>} />
-        <Route path="/customcookie" element={<CustomCookie/>} />
-      </Routes>
+      <Footer />
     </BrowserRouter>
   )
 }

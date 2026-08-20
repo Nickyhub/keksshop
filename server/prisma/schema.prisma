@@ -1,0 +1,101 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String     @id @default(uuid())
+  email        String     @unique
+  passwordHash String
+  name         String
+  avatarUrl    String?
+  createdAt    DateTime   @default(now())
+  addresses    Address[]
+  orders       Order[]
+  feedback     Feedback[]
+}
+
+model Address {
+  id         String   @id @default(uuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  label      String
+  street     String
+  postalCode String
+  city       String
+  country    String   @default("DE")
+  isDefault  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  orders     Order[]
+}
+
+enum OrderStatus {
+  PENDING_PAYMENT
+  PAID
+  FAILED
+  FULFILLED
+  CANCELLED
+}
+
+enum PaymentProvider {
+  STRIPE
+  PAYPAL
+  KLARNA
+}
+
+model Order {
+  id              String           @id @default(uuid())
+  userId          String
+  user            User             @relation(fields: [userId], references: [id])
+  addressId       String?
+  address         Address?         @relation(fields: [addressId], references: [id], onDelete: SetNull)
+  shipStreet      String
+  shipPostalCode  String
+  shipCity        String
+  shipCountry     String
+  status          OrderStatus      @default(PENDING_PAYMENT)
+  subtotalCents   Int
+  totalCents      Int
+  currency        String           @default("EUR")
+  paymentProvider PaymentProvider?
+  paymentRef      String?
+  paymentStatus   String?
+  isFavorite      Boolean          @default(false)
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  items           OrderItem[]
+}
+
+model OrderItem {
+  id             String @id @default(uuid())
+  orderId        String
+  order          Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  kind           String
+  quantity       Int
+  unitPriceCents Int
+  lineTotalCents Int
+  payload        Json
+}
+
+model Feedback {
+  id                 String   @id @default(uuid())
+  userId             String?
+  user               User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  name               String
+  message            String?
+  cookieIds          Json // CookieId[]
+  overallRating      Int
+  deliveryRating     Int?
+  tasteRating        Int?
+  softnessRating     Int? // 1 (soft) .. 5 (hard)
+  freshnessRating    Int?
+  sweetnessRating    Int? // 1 (not sweet enough) .. 5 (too sweet)
+  aromaRating        Int?
+  presentationRating Int?
+  portionRating      Int?
+  createdAt          DateTime @default(now())
+}

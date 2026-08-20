@@ -9,6 +9,36 @@
   --color-cinnamon: #8B4A2B;
   --color-espresso: #3B2417;
 
-  background-color: var(--color-creme);
-  color: var(--color-espresso);
+  --color-accent-100: #FBF0D6;
+  --color-accent-500: #D4A017;
+  --color-accent-700: #8B4A2B;
+  --color-accent-900: #3B2417;
+  --color-divider: color-mix(in srgb, #3B2417 18%, transparent);
+
+  --color-bg: var(--color-creme);
+  --color-text: var(--color-espresso);
+  --color-surface: var(--color-oat);
+
+  --radius-sm: 4px;
+  --radius-md: 4px;
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Lora', serif;
+
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #241509;
+  --color-text: #F3E7D2;
+  --color-surface: #3A2414;
+  --color-accent-100: #4A3113;
+  --color-accent-700: #E8B84B;
+  --color-divider: color-mix(in srgb, #F3E7D2 18%, transparent);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
 }

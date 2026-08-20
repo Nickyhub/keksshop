@@ -1,0 +1,21 @@
+.site-footer {
+  background: var(--color-espresso);
+  color: color-mix(in srgb, var(--color-creme) 80%, transparent);
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.site-footer-brand {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color-creme);
+}
+
+.site-footer-tagline {
+  font-size: 13px;
+}

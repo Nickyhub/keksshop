@@ -1,0 +1,23 @@
+.virtue-strip {
+  max-width: 1120px;
+  margin: 64px auto 0;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  text-align: center;
+}
+
+.virtue h4 {
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent-700);
+  margin: 0 0 6px;
+}
+
+.virtue p {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--color-text) 78%, transparent);
+  margin: 0;
+}

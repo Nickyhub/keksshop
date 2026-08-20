@@ -1,0 +1,126 @@
+.site-header {
+  background: var(--color-chocolate);
+  color: var(--color-creme);
+  position: relative;
+  padding: 16px 28px;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--color-creme);
+}
+
+.brand-logo {
+  height: 52px;
+  width: auto;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 26px;
+  letter-spacing: 0.01em;
+}
+
+.header-actions {
+  position: absolute;
+  right: 28px;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-divider {
+  width: 1px;
+  height: 16px;
+  background: color-mix(in srgb, var(--color-creme) 35%, transparent);
+}
+
+.settings-menu {
+  position: relative;
+}
+
+.settings-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-creme);
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.settings-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 200px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  z-index: 40;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.settings-panel-label {
+  font-size: 13px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.theme-switch {
+  width: 38px;
+  height: 22px;
+  border-radius: 11px;
+  border: 1px solid var(--color-divider);
+  background: var(--color-divider);
+  position: relative;
+  cursor: pointer;
+  padding: 0;
+}
+
+.theme-switch.on {
+  background: var(--color-gold);
+}
+
+.theme-switch-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-creme);
+  transition: left 0.15s;
+}
+
+.theme-switch.on .theme-switch-thumb {
+  left: 18px;
+}
+
+/* Header text stays legible against the fixed chocolate background in dark mode too. */
+.site-header .language-switcher button {
+  color: var(--color-creme);
+  border-color: color-mix(in srgb, var(--color-creme) 55%, transparent);
+}
+
+.site-header .language-switcher button.active {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-espresso);
+}

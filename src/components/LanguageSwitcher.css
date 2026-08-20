@@ -1,0 +1,19 @@
+.language-switcher {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.language-switcher button {
+  background: none;
+  border: 1px solid var(--color-caramel);
+  color: var(--color-espresso);
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.language-switcher button.active {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+}

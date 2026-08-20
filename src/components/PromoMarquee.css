@@ -1,0 +1,36 @@
+.promo-marquee {
+  background: var(--color-espresso);
+  height: 56px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.promo-marquee-track {
+  display: flex;
+  gap: 48px;
+  white-space: nowrap;
+  animation: promo-marquee-scroll 24s linear infinite;
+  padding-left: 48px;
+}
+
+.promo-marquee-item {
+  color: var(--color-creme);
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.promo-marquee-star {
+  color: var(--color-gold);
+}
+
+@keyframes promo-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

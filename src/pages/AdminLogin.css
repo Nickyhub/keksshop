@@ -1,0 +1,62 @@
+.admin-login-page {
+  display: flex;
+  justify-content: center;
+  padding: 90px 28px;
+}
+
+.admin-login-page .account-form {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: center;
+}
+
+.admin-login-page .account-form h1 {
+  margin: 0;
+}
+
+.admin-login-page .account-form-sub {
+  margin: 0 0 8px;
+  color: color-mix(in srgb, var(--color-text) 75%, transparent);
+  font-size: 14px;
+}
+
+.admin-login-page .account-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  font-size: 13px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.admin-login-page .account-field input {
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.admin-login-page .account-error {
+  color: #b3382c;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-login-page .add-to-basket-button {
+  background: var(--color-gold);
+  color: var(--color-espresso);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px 26px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}

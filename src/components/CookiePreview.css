@@ -1,0 +1,89 @@
+.cookie-diagram-wrap {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.cookie-diagram {
+  position: relative;
+  width: 340px;
+  height: 340px;
+}
+
+.cookie-diagram-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-divider);
+}
+
+.cookie-diagram-dough {
+  position: absolute;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition:
+    top 0.3s,
+    left 0.3s,
+    right 0.3s,
+    bottom 0.3s;
+}
+
+.cookie-diagram-label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.cookie-diagram-weight {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 22px;
+  margin-top: 2px;
+}
+
+.cookie-diagram-speck {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.cookie-diagram-callout {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 110px;
+  transition:
+    left 0.3s,
+    top 0.3s;
+}
+
+.cookie-diagram-callout-label {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--color-text) 55%, transparent);
+}
+
+.cookie-diagram-callout-value {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-accent-700);
+}
+
+.cookie-diagram-hint {
+  font-size: 12px;
+  color: color-mix(in srgb, var(--color-text) 60%, transparent);
+  text-align: center;
+  max-width: 280px;
+  margin: 0;
+}

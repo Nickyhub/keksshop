@@ -1,0 +1,176 @@
+.admin-dashboard-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 28px 90px;
+}
+
+.admin-dashboard-page .account-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.admin-dashboard-page .account-header-row h1 {
+  margin: 0;
+}
+
+.admin-dashboard-page .account-tab-bar {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--color-divider);
+  margin-bottom: 24px;
+}
+
+.admin-dashboard-page .account-tab-bar button {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 2px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.admin-dashboard-page .account-tab-bar button.active {
+  border-bottom-color: var(--color-gold);
+  color: var(--color-accent-700);
+}
+
+.admin-dashboard-page .account-tab-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-dashboard-page .account-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  background: var(--color-bg);
+}
+
+.admin-dashboard-page .account-card h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.admin-dashboard-page .account-card-sub {
+  margin: 0;
+  font-size: 13px;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}
+
+.admin-dashboard-page .account-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex: none;
+}
+
+.admin-dashboard-page .account-tag {
+  background: color-mix(in srgb, var(--color-gold) 18%, transparent);
+  color: var(--color-accent-700);
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+.admin-dashboard-page .account-card-total {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-gold);
+}
+
+.admin-dashboard-page .account-secondary-button {
+  background: transparent;
+  border: 1px solid var(--color-divider);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.admin-dashboard-page .account-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.admin-dashboard-page .account-field input,
+.admin-dashboard-page .account-field select {
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.admin-dashboard-page .add-to-basket-button {
+  background: var(--color-gold);
+  color: var(--color-espresso);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 10px 22px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.admin-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.admin-ingredient-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.admin-ingredient-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+.admin-ingredient-row:not(:last-child) {
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.admin-ingredient-row span:last-child {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-gold);
+}
+
+.admin-approximation-note {
+  margin-top: 16px;
+  font-size: 12px;
+  color: color-mix(in srgb, var(--color-text) 60%, transparent);
+}
